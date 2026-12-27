@@ -87,7 +87,7 @@ Chilling with code💻, music🎶, bots🤖 and thoughts💭!
 ## Latest Github Activity
 
 <!-- GITHUB:START -->
-- [SidharthArya starred vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)
+- [SidharthArya starred BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 <!-- GITHUB:END -->
 
 ## Top Followers
