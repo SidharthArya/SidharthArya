@@ -87,6 +87,7 @@ Chilling with code💻, music🎶, bots🤖 and thoughts💭!
 ## Latest Github Activity
 
 <!-- GITHUB:START -->
+- [SidharthArya starred leofan90/Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models)
 - [SidharthArya starred BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 <!-- GITHUB:END -->
 
